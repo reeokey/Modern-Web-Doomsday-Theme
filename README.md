@@ -2,11 +2,6 @@
 
 Website fan-made bertema sinematik dark green yang dibuat dengan HTML, CSS, dan JavaScript murni.
 
-## Cara menjalankan
-1. Ekstrak file ZIP.
-2. Buka folder `REVALDIOKEY-DOOM-ARCHIVE` menggunakan VS Code.
-3. Jalankan `index.html` menggunakan Live Server, atau buka langsung melalui browser.
-
 ## Struktur folder
 - `index.html` — struktur dan konten website.
 - `style.css` — desain, layout responsif, dan animasi.
